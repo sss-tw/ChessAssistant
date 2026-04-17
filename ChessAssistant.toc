@@ -1,0 +1,12 @@
+## Interface: 11200
+## Title: ChessAssistant
+## Title-zhCN: 象棋助手
+## Notes: Chess hall helper + shackles alert
+## Notes-zhCN: 象棋大厅自动处理黑暗屈从下跪以及国王之怒视线提醒；军团镣铐提示并禁用移动键。国王之怒视线提醒需要 UnitXP_SP3（自行下载）。
+## Version: 1.0.0.260310
+## Author: 旧德二世
+## X-Thanks-zhCN: 感谢原作者“缺德不呀”提供最初版本与灵感
+## SavedVariables: ChessAssistantDB
+
+ChessAssistant.lua
+ChessAssistantInstallCheck.lua
